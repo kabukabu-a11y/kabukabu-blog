@@ -22,6 +22,7 @@ const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
       <span>{fmtDate(post.data.date)}</span>
       {post.data.tags.map((t) => <span>#{t}</span>)}
     </div>
+    {post.data.ogImage && <img src={post.data.ogImage} alt="" />}
     {toc.length >= 2 && (
       <nav class="toc">
         <div class="toc-title">目次</div>

@@ -9,7 +9,6 @@ draft: false
 ogImage: "/images/originos7/hero.jpg"
 ---
 
-![S50 Pro miniとiQOO Pad Ultra（どちらもOriginOS 7）](/images/originos7/hero.jpg)
 
 ## はじめに：まず「評価が悪い」話から
 
