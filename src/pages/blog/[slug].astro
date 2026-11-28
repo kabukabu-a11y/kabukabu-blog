@@ -9,7 +9,8 @@ export async function getStaticPaths() {
 }
 
 const { post } = Astro.props;
-const { Content } = await render(post);
+const { Content, headings } = await render(post);
+const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
 ---
 
 <Base title={post.data.title} description={post.data.description} image={post.data.ogImage}>
@@ -21,6 +22,16 @@ const { Content } = await render(post);
       <span>{fmtDate(post.data.date)}</span>
       {post.data.tags.map((t) => <span>#{t}</span>)}
     </div>
+    {toc.length >= 2 && (
+      <nav class="toc">
+        <div class="toc-title">目次</div>
+        <ul>
+          {toc.map((h) => (
+            <li class={`toc-d${h.depth}`}><a href={`#${h.slug}`}>{h.text}</a></li>
+          ))}
+        </ul>
+      </nav>
+    )}
     <Content />
     {post.data.noteUrl && (
       <p><a href={post.data.noteUrl} target="_blank" rel="noopener">noteで読む（移行前の原文）</a></p>
