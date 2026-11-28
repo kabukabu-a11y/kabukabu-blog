@@ -83,6 +83,7 @@ footer.site {
   border-radius: 10px; padding: 10px 14px; max-width: 340px;
 }
 .sns-card:hover { text-decoration: none; }
+.sns-card + .sns-card { margin-top: 10px; }
 .sns-card img { width: 48px; height: 48px; border-radius: 50%; }
 .sns-meta { display: flex; flex-direction: column; line-height: 1.5; }
 .sns-name { font-weight: 700; color: var(--fg); }
