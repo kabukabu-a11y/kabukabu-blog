@@ -25,5 +25,52 @@ const { Content } = await render(post);
     {post.data.noteUrl && (
       <p><a href={post.data.noteUrl} target="_blank" rel="noopener">noteで読む（移行前の原文）</a></p>
     )}
+    <div class="like-box">
+      <button id="like-btn" class="like-btn" type="button" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        <span>スキ</span>
+        <span id="like-count">0</span>
+      </button>
+    </div>
   </article>
+  <script define:vars={{ slug: post.id }}>
+    (function () {
+      var btn = document.getElementById('like-btn');
+      var countEl = document.getElementById('like-count');
+      if (!btn || !countEl) return;
+      var key = 'liked:' + slug;
+      var liked = false;
+      try { liked = localStorage.getItem(key) === '1'; } catch (e) {}
+      function paint() {
+        btn.classList.toggle('liked', liked);
+        btn.setAttribute('aria-pressed', String(liked));
+      }
+      paint();
+      fetch('/api/likes/' + slug)
+        .then(function (r) { return r.json(); })
+        .then(function (d) { countEl.textContent = d.count; })
+        .catch(function () {});
+      btn.addEventListener('click', function () {
+        var action = liked ? 'unlike' : 'like';
+        btn.disabled = true;
+        fetch('/api/likes/' + slug, {
+          method: 'POST',
+          headers: { 'content-type': 'application/json' },
+          body: JSON.stringify({ action: action }),
+        })
+          .then(function (r) { return r.json(); })
+          .then(function (d) {
+            countEl.textContent = d.count;
+            liked = !liked;
+            try {
+              if (liked) localStorage.setItem(key, '1');
+              else localStorage.removeItem(key);
+            } catch (e) {}
+            paint();
+          })
+          .catch(function () {})
+          .finally(function () { btn.disabled = false; });
+      });
+    })();
+  </script>
 </Base>

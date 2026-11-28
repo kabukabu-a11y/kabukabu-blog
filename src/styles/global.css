@@ -92,3 +92,18 @@ footer.site {
 .sns-name { font-weight: 700; color: var(--fg); }
 .sns-handle { font-size: 13px; color: var(--muted); }
 article.post img.shot { max-width: 320px; max-height: none; }
+.like-box { margin: 36px 0 10px; text-align: center; }
+.like-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 10px 22px; border-radius: 999px; cursor: pointer;
+  border: 1px solid var(--border); background: var(--card); color: var(--fg);
+  font-size: 15px; font-family: inherit;
+  transition: transform .1s ease, border-color .2s ease;
+}
+.like-btn:hover { border-color: #e5637e; }
+.like-btn:active { transform: scale(.93); }
+.like-btn svg { width: 20px; height: 20px; fill: none; stroke: #e5637e; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.like-btn.liked { border-color: #e5637e; }
+.like-btn.liked svg { fill: #e5637e; }
+.like-btn:disabled { opacity: .6; cursor: default; }
+#like-count { font-weight: 700; }
