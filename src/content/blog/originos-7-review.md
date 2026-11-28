@@ -6,7 +6,6 @@ category: "review"
 type: "review"
 tags: ["OriginOS", "vivo", "iQOO", "中華スマホ", "Android", "タブレット"]
 draft: false
-unlisted: true
 ogImage: "/images/originos7/hero.jpg"
 ---
 
