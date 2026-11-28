@@ -20,6 +20,8 @@ OriginOS 7は、配信直後に中国のガジェット好きの集まるCoolAPK
 
 先に結論だけ言うと、**「触り心地は本物に良くなった。でも完成品じゃない」** です。
 
+※AI機能（蓝心小Vなど）は日本では使えないので、この記事では丸ごと抜きにしています。
+
 <img class="shot" src="/images/originos7/update.jpg" alt="S50 Pro miniのシステムアップデート画面（OriginOS 7）">
 
 ## 流暢度：ここは文句なしに進化
