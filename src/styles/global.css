@@ -60,7 +60,10 @@ h2.section {
   border-radius: 999px; padding: 0 8px; line-height: 1.7;
 }
 .badge.cat { background: var(--accent); color: #fff; }
-article.post img { max-width: 100%; height: auto; border-radius: 8px; }
+article.post img {
+  max-width: 100%; height: auto; border-radius: 8px;
+  display: block; margin: 16px auto; max-height: 560px; width: auto;
+}
 article.post h2 { font-size: 20px; margin-top: 28px; }
 article.post pre {
   background: var(--card); border: 1px solid var(--border);
