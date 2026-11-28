@@ -91,3 +91,4 @@ footer.site {
 .sns-meta { display: flex; flex-direction: column; line-height: 1.5; }
 .sns-name { font-weight: 700; color: var(--fg); }
 .sns-handle { font-size: 13px; color: var(--muted); }
+article.post img.shot { max-width: 320px; max-height: none; }

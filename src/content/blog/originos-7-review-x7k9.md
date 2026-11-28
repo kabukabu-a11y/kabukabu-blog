@@ -20,7 +20,7 @@ OriginOS 7は、配信直後に中国のガジェット好きの集まる酷安�
 
 先に結論だけ言うと、**「触り心地は本物に良くなった。でも完成品じゃない」** です。
 
-![S50 Pro miniのシステムアップデート画面（OriginOS 7）](/images/originos7/update.jpg)
+<img class="shot" src="/images/originos7/update.jpg" alt="S50 Pro miniのシステムアップデート画面（OriginOS 7）">
 
 ## 流暢度：ここは文句なしに進化
 
@@ -36,7 +36,7 @@ OriginOS 7は、配信直後に中国のガジェット好きの集まる酷安�
 
 OriginOS 7の見た目の核は、新しい半透明素材（動的透彩素材）です。
 
-![マイナス1画面。パネル越しに壁紙が透ける素材感](/images/originos7/glass.jpg)
+<img class="shot" src="/images/originos7/glass.jpg" alt="マイナス1画面。パネル越しに壁紙が透ける素材感">
 
 - コントロールセンター、通知、アイコン、ウィジェット、ドックまで全面ガラス質。壁紙の色がスイッチやスライダーに透けて見える
 - 濃さは **真実（リアル）／自然／柔和（ソフト）の3段階** から選択可能。ガラス感が苦手なら柔和でほぼマットにも寄せられる
@@ -46,9 +46,9 @@ OriginOS 7の見た目の核は、新しい半透明素材（動的透彩素材�
 - 個人的に一番気に入っているのが **ダークのアイコン** 。ほぼ全てのアプリのアイコンをダークモード化できるので、暗い壁紙にしてもアイコンだけ浮くことがない
 - さらに、アプリアイコンは **好きな画像（JPEG／PNG）にも差し替えられる** 。アイコンスタイルの画面から選ぶだけ
 
-![ダークモードのアイコン](/images/originos7/dark-icons.jpg)
+<img class="shot" src="/images/originos7/dark-icons.jpg" alt="ダークモードのアイコン">
 
-![iQOO Pad Ultraのホーム画面。ほぼ全アプリがダークアイコンに](/images/originos7/home-dark.jpg)
+<img class="shot" src="/images/originos7/home-dark.jpg" alt="iQOO Pad Ultraのホーム画面。ほぼ全アプリがダークアイコンに">
 
 正直、方向性はiOS 26のLiquid Glassとかなり近いです。ただ、Appleが「透明度を落とす」オプションを後から足したのに対して、こちらは最初から3段階で選べるのは地味に偉いと思います。
 
@@ -72,7 +72,7 @@ OriginOS 7の見た目の核は、新しい半透明素材（動的透彩素材�
 
 カスタマイズの量で言えば、ここは間違いなく歴代OriginOSで一番です。
 
-![ロック画面の時計カスタマイズ（スタイル／フォント／カラー）](/images/originos7/lock-clock.jpg)
+<img class="shot" src="/images/originos7/lock-clock.jpg" alt="ロック画面の時計カスタマイズ（スタイル／フォント／カラー）">
 
 ![ロック画面のデコレーション（水の動的効果）](/images/originos7/lock-deco.jpg)
 
@@ -85,11 +85,11 @@ OriginOS 7の見た目の核は、新しい半透明素材（動的透彩素材�
 
 タブレット版（OriginOS 7 HD）だと **フローティングウィンドウの改善** が地味に効いていて、小窓を複数並べても破綻しません。サイドから出す **Originワークベンチ** もよくできていて、大画面だと特に便利です。
 
-![フローティングウィンドウを2つ開いたところ（iQOO Pad Ultra）](/images/originos7/floating.jpg)
+<img class="shot" src="/images/originos7/floating.jpg" alt="フローティングウィンドウを2つ開いたところ（iQOO Pad Ultra）">
 
-![Originワークベンチ。左端に起動中のアプリがサムネイルで並ぶ](/images/originos7/workbench.jpg)
+<img class="shot" src="/images/originos7/workbench.jpg" alt="Originワークベンチ。左端に起動中のアプリがサムネイルで並ぶ">
 
-![iQOO Pad Ultraでの分割画面（設定）](/images/originos7/tablet.jpg)
+<img class="shot" src="/images/originos7/tablet.jpg" alt="iQOO Pad Ultraでの分割画面（設定）">
 
 ## 不満点：酷安の評価が落ちた本当の理由
 
@@ -113,17 +113,21 @@ OriginOS 7の見た目の核は、新しい半透明素材（動的透彩素材�
 
 ### ColorOS 17（Find X9 Ultra）
 
-流暢度はOriginOS 7と双璧で、甲乙つけがたいです。設定項目の深さと「弄って作る」楽しさはColorOSが上で、Shizukuやモジュールで攻めるならこっち。逆に、ロック画面やコントロールセンターの"見せ方"の気持ちよさは、OriginOS 7が一歩リードしている印象です。
+<img class="shot" src="/images/originos7/coloros2.jpg" alt="ColorOS 17のホーム画面">
+
+流暢度とアニメーションの気持ちよさはOriginOS 7と双璧で、甲乙つけがたいです。大きな時計のデザインも17でかなり良くなりました。設定項目の深さと「弄って作る」楽しさはColorOSが上で、Shizukuやモジュールで攻めるならこっち。ただし、4つの中では唯一、液体ガラスデザインを採用していません。ロック画面やコントロールセンターの"見せ方"の気持ちよさは、OriginOS 7が一歩リードしている印象です。
 
 ### MagicOS 11（Magic8 Pro）
 
-こちらも液体ガラス組で、アニメーションは前世代比+20%を謳うだけあって軽快。売りのYoyoのエージェントAIは、連携サービスの中心が中国国内のアプリなので、日本だと本領発揮はしにくいです（小Vと同じ事情）。その代わり、ストレージ圧縮みたいな実務系の機能は地味に強い。
+<img class="shot" src="/images/originos7/magicos2.jpg" alt="MagicOS 11のホーム画面">
+
+こちらも液体ガラス組。アニメーションは前世代より確かに良くなりましたが、ColorOSやOriginOSと並べて触ると、流暢度ではまだ一歩劣ります。売りのYoyoのエージェントAIは、連携サービスの中心が中国国内のアプリなので、日本だと本領発揮はしにくいです（小Vと同じ事情）。その代わり、ストレージ圧縮みたいな実務系の機能は地味に強い。
 
 ### HyperOS 4
 
 ※実機は手元にないので、ここは公表情報ベースです（画像は公式のもの）
 
-![HyperOS 4のホーム画面（公式画像）](/images/originos7/hyperos.jpg)
+<img class="shot" src="/images/originos7/hyperos.jpg" alt="HyperOS 4のホーム画面（公式画像）">
 
 「ソフトライトガラス」ということで、結局4社ともガラスデザインに収束した感があります。公称ではアプリのウォームスタートが3比で8.7%短縮など地道に速くなっていて、機能の総量と米家エコシステムの広さは最強クラス。その分、設定は迷路になりがちです。
 
