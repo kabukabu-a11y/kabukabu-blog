@@ -4,7 +4,7 @@ description: "配信直後に酷安のスコアが9.6から3.8まで落ちたOri
 date: 2026-11-28
 category: "review"
 type: "review"
-tags: ["OriginOS", "vivo"]
+tags: ["OriginOS", "vivo", "iQOO", "中華スマホ", "Android", "タブレット"]
 draft: false
 unlisted: true
 ogImage: "/images/originos7/hero.jpg"
