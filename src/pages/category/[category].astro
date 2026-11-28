@@ -11,7 +11,7 @@ export function getStaticPaths() {
 }
 
 const { category } = Astro.params;
-const posts = (await getCollection('blog'))
+const posts = (await getCollection('blog', ({ data }) => (import.meta.env.PROD ? !data.draft : true)))
   .filter((p) => p.data.category === category)
   .sort((a, b) => b.data.date.getTime() - a.data.date.getTime());
 ---

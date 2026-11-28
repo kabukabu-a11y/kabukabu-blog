@@ -4,7 +4,7 @@ import Base from '../../layouts/Base.astro';
 import { CATEGORY_LABEL, TYPE_LABEL, fmtDate } from '../../lib/labels.js';
 
 export async function getStaticPaths() {
-  const posts = await getCollection('blog');
+  const posts = await getCollection('blog', ({ data }) => (import.meta.env.PROD ? !data.draft : true));
   return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
 }
 

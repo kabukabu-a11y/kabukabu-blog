@@ -6,7 +6,7 @@ type: review
 tags: ["OnePlus Pad 4"]
 likes: 8
 noteUrl: "https://note.com/clean_ixia3492/n/n3e24b2a68643"
-draft: true
+draft: false
 ---
 
 noteから移行予定の記事です。本文は移行作業で入ります（原文は上のnoteリンク）。
