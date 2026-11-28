@@ -69,7 +69,7 @@ OriginOS 7の見た目の核は、新しい半透明素材（動的透彩素材�
 
 ![コントロールセンター（2台とも新レイアウトに組み替え済み。端末名とWi-Fi名はモザイク済み）](/images/originos7/control.jpg)
 
-<img class="shot" src="/images/originos7/control-edit.jpg" alt="コントロールセンターの編集画面（タイルの追加・削除・並べ替えができる。Wi-Fi名はモザイク済み）">
+<img class="shot" src="/images/originos7/control-edit.jpg" alt="コントロールセンターの編集画面（タイルの追加・削除・並べ替えができる。端末名とWi-Fi名はモザイク済み）">
 
 ### ロック画面とホーム画面
 
