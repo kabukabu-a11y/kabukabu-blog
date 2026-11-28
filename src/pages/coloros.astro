@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import { TYPE_LABEL, fmtDate } from '../lib/labels.js';
 
-const posts = (await getCollection('blog', ({ data }) => (import.meta.env.PROD ? !data.draft : true)))
+const posts = (await getCollection('blog', ({ data }) => (import.meta.env.PROD ? (!data.draft && !data.unlisted) : true)))
   .filter((p) => p.data.tags.some((t) => t.includes('ColorOS')))
   .sort((a, b) => (b.data.likes ?? 0) - (a.data.likes ?? 0));
 ---

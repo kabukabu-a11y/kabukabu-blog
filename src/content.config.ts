@@ -12,6 +12,7 @@ const blog = defineCollection({
     likes: z.number().optional(),
     noteUrl: z.string().optional(),
     draft: z.boolean().default(true),
+    unlisted: z.boolean().default(false),
   }),
 });
 
