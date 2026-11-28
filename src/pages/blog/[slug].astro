@@ -1,0 +1,29 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import { CATEGORY_LABEL, TYPE_LABEL, fmtDate } from '../../lib/labels.js';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<Base title={post.data.title}>
+  <article class="post">
+    <h1>{post.data.title}</h1>
+    <div class="meta">
+      <span class="badge cat">{CATEGORY_LABEL[post.data.category]}</span>
+      <span class="badge">{TYPE_LABEL[post.data.type]}</span>
+      <span>{fmtDate(post.data.date)}</span>
+      {post.data.tags.map((t) => <span>#{t}</span>)}
+    </div>
+    <Content />
+    {post.data.noteUrl && (
+      <p><a href={post.data.noteUrl} target="_blank" rel="noopener">noteで読む（移行前の原文）</a></p>
+    )}
+  </article>
+</Base>
