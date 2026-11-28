@@ -107,3 +107,8 @@ article.post img.shot { max-width: 320px; max-height: none; }
 .like-btn.liked svg { fill: #e5637e; }
 .like-btn:disabled { opacity: .6; cursor: default; }
 #like-count { font-weight: 700; }
+.post-footer {
+  margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--border);
+  color: var(--muted); font-size: 14px; text-align: center;
+}
+.post-footer p { margin: 6px 0; }
