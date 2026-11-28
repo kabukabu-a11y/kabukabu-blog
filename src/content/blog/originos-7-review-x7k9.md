@@ -7,6 +7,7 @@ type: "review"
 tags: ["OriginOS", "vivo"]
 draft: false
 unlisted: true
+ogImage: "/images/originos7/hero.jpg"
 ---
 
 ![S50 Pro miniとiQOO Pad Ultra（どちらもOriginOS 7）](/images/originos7/hero.jpg)
@@ -85,6 +86,8 @@ OriginOS 7の見た目の核は、新しい半透明素材（動的透彩素材�
 タブレット版（OriginOS 7 HD）だと **フローティングウィンドウの改善** が地味に効いていて、小窓を複数並べても破綻しません。サイドから出す **Originワークベンチ** もよくできていて、大画面だと特に便利です。
 
 ![フローティングウィンドウを2つ開いたところ（iQOO Pad Ultra）](/images/originos7/floating.jpg)
+
+![Originワークベンチ。左端に起動中のアプリがサムネイルで並ぶ](/images/originos7/workbench.jpg)
 
 ![iQOO Pad Ultraでの分割画面（設定）](/images/originos7/tablet.jpg)
 

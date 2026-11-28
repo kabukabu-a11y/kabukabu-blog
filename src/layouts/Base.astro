@@ -4,8 +4,10 @@ import '../styles/global.css';
 interface Props {
   title: string;
   description?: string;
+  image?: string;
 }
-const { title, description } = Astro.props;
+const { title, description, image } = Astro.props;
+const ogImage = new URL(image ?? '/og2.jpg', Astro.site);
 const pageTitle = title === 'かぶかぶ' ? 'かぶかぶ' : `${title}｜かぶかぶ`;
 ---
 
@@ -22,7 +24,11 @@ const pageTitle = title === 'かぶかぶ' ? 'かぶかぶ' : `${title}｜かぶ
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32-2.png" />
     <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192-2.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon-2.png" />
-    <meta property="og:image" content={new URL('/og2.jpg', Astro.site)} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={pageTitle} />
+    {description && <meta name="twitter:description" content={description} />}
+    <meta name="twitter:image" content={ogImage} />
   </head>
   <body>
     <header class="site">
