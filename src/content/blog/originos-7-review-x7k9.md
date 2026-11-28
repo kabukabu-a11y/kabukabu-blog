@@ -115,6 +115,10 @@ OriginOS 7の見た目の核は、新しい半透明素材（動的透彩素材�
 
 手元には他社の現行OSも揃っているので、並べて触った印象も書いておきます。
 
+ちなみにCoolAPKのスコアを並べるとこんな感じです。HyperOS 4が9.2、ColorOS 17が9.0の一方で、OriginOS 7は3.8。数字だけ見ると、別次元の叩かれ方をしています。
+
+<img class="shot" src="/images/originos7/coolapk.jpg" alt="CoolAPKのOS評価一覧（HyperOS 4：9.2、ColorOS 17：9.0、OriginOS 7：3.8）">
+
 ### ColorOS 17（Find X9 Ultra）
 
 <img class="shot" src="/images/originos7/coloros2.jpg" alt="ColorOS 17のホーム画面">
