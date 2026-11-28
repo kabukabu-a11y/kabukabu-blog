@@ -16,6 +16,10 @@ ogImage: "/images/originos7/hero.jpg"
 
 OriginOS 7は、配信直後に中国のガジェット好きの集まるCoolAPKでスコアが **9.6 → 4.4 → 一時は3.8** まで落ちたOSです。大バージョンアップでここまで叩かれるのは珍しい。
 
+他のOSと並べるとこんな感じで、HyperOS 4は9.2、ColorOS 17は9.0。OriginOS 7の3.8だけが浮いています。
+
+<img class="shot" src="/images/originos7/coolapk.jpg" alt="CoolAPKのOS評価一覧（HyperOS 4：9.2、ColorOS 17：9.0、OriginOS 7：3.8）">
+
 じゃあ実際どうなのか。手元のvivo S50 Pro miniとiQOO Pad Ultraの2台で普段使いしながら、CoolAPKのレビューでよく挙がる項目（流暢度、UI、カスタマイズ性、不満点）に沿ってぶっちゃけで書いていきます。ついでにOriginOS 5と6も同時に触って、世代でどう変わったかも比べながら書いています。
 
 先に結論だけ言うと、**「触り心地は本物に良くなった。でも完成品じゃない」** です。
@@ -114,10 +118,6 @@ OriginOS 7の見た目の核は、新しい半透明素材（動的透彩素材�
 ## 他のOSと比べると
 
 手元には他社の現行OSも揃っているので、並べて触った印象も書いておきます。
-
-ちなみにCoolAPKのスコアを並べるとこんな感じです。HyperOS 4が9.2、ColorOS 17が9.0の一方で、OriginOS 7は3.8。数字だけ見ると、別次元の叩かれ方をしています。
-
-<img class="shot" src="/images/originos7/coolapk.jpg" alt="CoolAPKのOS評価一覧（HyperOS 4：9.2、ColorOS 17：9.0、OriginOS 7：3.8）">
 
 ### ColorOS 17（Find X9 Ultra）
 
