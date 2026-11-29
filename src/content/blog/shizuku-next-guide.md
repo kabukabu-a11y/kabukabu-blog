@@ -7,7 +7,6 @@ type: guide
 tags: ["Shizuku", "Shizuku-Next", "Android", "中国版スマホ", "OriginOS", "ColorOS"]
 likes: 0
 draft: false
-unlisted: true
 ogImage: "/images/shizuku-next/hero-install.jpg"
 ---
 
