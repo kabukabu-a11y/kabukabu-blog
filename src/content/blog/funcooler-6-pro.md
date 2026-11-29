@@ -7,6 +7,7 @@ tags: ["Black Shark", "冷却"]
 likes: 4
 noteUrl: "https://note.com/clean_ixia3492/n/n988ca229b868"
 draft: false
+ogImage: "/images/note-covers/funcooler-6-pro.jpg"
 ---
 
 noteから移行予定の記事です。本文は移行作業で入ります（原文は上のnoteリンク）。
