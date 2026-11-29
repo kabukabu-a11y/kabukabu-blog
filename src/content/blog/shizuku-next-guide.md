@@ -8,7 +8,7 @@ tags: ["Shizuku", "Shizuku-Next", "Android", "中国版スマホ", "OriginOS", "
 likes: 0
 draft: false
 unlisted: true
-ogImage: "/images/shizuku-next/step7-running.jpg"
+ogImage: "/images/shizuku-next/hero-install.jpg"
 ---
 
 「Shizuku（しずく）」という名前、Androidをいじっていると一度は聞いたことがあると思います。
