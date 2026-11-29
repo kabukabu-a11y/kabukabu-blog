@@ -121,3 +121,10 @@ article.post img.shot { max-width: 320px; max-height: none; }
 .toc li { margin: 3px 0; }
 .toc li.toc-d3 { margin-left: 18px; list-style: none; font-size: 14px; }
 html { scroll-behavior: smooth; }
+.linkcard {
+  background: var(--card); border: 1px solid var(--border);
+  border-radius: 10px; padding: 12px 16px; margin: 14px 0;
+}
+.linkcard a { color: var(--muted); display: block; font-size: 13px; line-height: 1.6; }
+.linkcard a:hover { text-decoration: none; border-color: var(--accent); }
+.linkcard strong { font-size: 15px; color: var(--fg); }
