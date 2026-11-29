@@ -123,8 +123,15 @@ article.post img.shot { max-width: 320px; max-height: none; }
 html { scroll-behavior: smooth; }
 .linkcard {
   background: var(--card); border: 1px solid var(--border);
-  border-radius: 10px; padding: 12px 16px; margin: 14px 0;
+  border-radius: 10px; margin: 14px 0; overflow: hidden;
 }
-.linkcard a { color: var(--muted); display: block; font-size: 13px; line-height: 1.6; }
-.linkcard a:hover { text-decoration: none; border-color: var(--accent); }
-.linkcard strong { font-size: 15px; color: var(--fg); }
+.linkcard a { display: flex; align-items: stretch; color: var(--muted); }
+.linkcard a:hover { text-decoration: none; }
+.lc-text {
+  flex: 1; min-width: 0; padding: 12px 14px;
+  display: flex; flex-direction: column; gap: 3px;
+  font-size: 13px; line-height: 1.55;
+}
+.lc-text strong { font-size: 15px; color: var(--fg); line-height: 1.4; }
+.lc-host { font-size: 12px; margin-top: 2px; }
+.lc-thumb { width: 118px; object-fit: cover; flex-shrink: 0; align-self: stretch; }

@@ -67,15 +67,15 @@ Shizuku-NextはGoogle Playにはありません。GitHubの公式リポジトリ
 
 <div class="linkcard">
 <a href="https://github.com/rushiranpise/Shizuku-Next">
-<strong>rushiranpise/Shizuku-Next</strong><br>
-GitHub — Shizuku-Next 公式リポジトリ
+<span class="lc-text"><strong>rushiranpise/Shizuku-Next</strong><span class="lc-desc">GitHub — Shizuku-Next 公式リポジトリ</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/shizuku-next.jpg" alt="">
 </a>
 </div>
 
 <div class="linkcard">
 <a href="https://github.com/rushiranpise/Shizuku-Next/releases">
-<strong>Releases · rushiranpise/Shizuku-Next</strong><br>
-GitHub — 最新版APKのダウンロードはこちら
+<span class="lc-text"><strong>Releases · rushiranpise/Shizuku-Next</strong><span class="lc-desc">GitHub — 最新版APKのダウンロードはこちら</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/shizuku-next-releases.jpg" alt="">
 </a>
 </div>
 
@@ -286,15 +286,15 @@ FCMを守るモジュールはOSごとに用意されていて、OriginOS向け�
 
 <div class="linkcard">
 <a href="https://github.com/miuiadmin/Berry-FCM">
-<strong>Berry-FCM（OriginOS／vivo向け）</strong><br>
-GitHub miuiadmin — OriginOSのFCMプッシュを守るShizukuモジュール
+<span class="lc-text"><strong>Berry-FCM（OriginOS／vivo向け）</strong><span class="lc-desc">GitHub miuiadmin — OriginOSのFCMプッシュを守るShizukuモジュール</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/berry-fcm.jpg" alt="">
 </a>
 </div>
 
 <div class="linkcard">
 <a href="https://github.com/kabukabu-a11y/coloros-fcm">
-<strong>ColorOS-FCM（ColorOS向け）</strong><br>
-GitHub kabukabu-a11y — ColorOS版のFCM守護モジュール（自作）
+<span class="lc-text"><strong>ColorOS-FCM（ColorOS向け）</strong><span class="lc-desc">GitHub kabukabu-a11y — ColorOS版のFCM守護モジュール（自作）</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/coloros-fcm.jpg" alt="">
 </a>
 </div>
 
@@ -351,8 +351,8 @@ GitHub kabukabu-a11y — ColorOS版のFCM守護モジュール（自作）
 
 <div class="linkcard">
 <a href="https://play.google.com/store/apps/details?id=org.circleai">
-<strong>Circle To Search - AI Select</strong><br>
-Google Play — 画面を囲んでAI検索・翻訳・OCRができるアプリ
+<span class="lc-text"><strong>Circle To Search - AI Select</strong><span class="lc-desc">Google Play — 画面を囲んでAI検索・翻訳・OCRができるアプリ</span><span class="lc-host">play.google.com</span></span>
+<img class="lc-thumb" src="/images/cards/circle-to-search.jpg" alt="">
 </a>
 </div>
 
@@ -382,8 +382,8 @@ Google Play — 画面を囲んでAI検索・翻訳・OCRができるアプリ
 
 <div class="linkcard">
 <a href="/blog/coloros-advanced/">
-<strong>ColorOS 上級者向け設定 shizuku rootモジュールなど</strong><br>
-かぶかぶ — ColorOSでShizukuを起動するための特別な手順はこちら
+<span class="lc-text"><strong>ColorOS 上級者向け設定 shizuku rootモジュールなど</strong><span class="lc-desc">かぶかぶ — ColorOSでShizukuを起動するための特別な手順はこちら</span><span class="lc-host">kabukabu.dpdns.org</span></span>
+<img class="lc-thumb" src="/images/cards/coloros-advanced.jpg" alt="">
 </a>
 </div>
 
@@ -409,8 +409,8 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 
 <div class="linkcard">
 <a href="https://github.com/aistra0528/Hail">
-<strong>Hail</strong><br>
-GitHub aistra0528 — Shizukuでアプリを凍結・無効化できるアプリ
+<span class="lc-text"><strong>Hail</strong><span class="lc-desc">GitHub aistra0528 — Shizukuでアプリを凍結・無効化できるアプリ</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/hail.jpg" alt="">
 </a>
 </div>
 
@@ -418,8 +418,8 @@ GitHub aistra0528 — Shizukuでアプリを凍結・無効化できるアプリ
 
 <div class="linkcard">
 <a href="https://github.com/samolego/Canta">
-<strong>Canta</strong><br>
-GitHub samolego — Shizukuでプリインアプリをアンインストール
+<span class="lc-text"><strong>Canta</strong><span class="lc-desc">GitHub samolego — Shizukuでプリインアプリをアンインストール</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/canta.jpg" alt="">
 </a>
 </div>
 
@@ -427,8 +427,8 @@ GitHub samolego — Shizukuでプリインアプリをアンインストール
 
 <div class="linkcard">
 <a href="https://github.com/iamr0s/Dhizuku">
-<strong>Dhizuku</strong><br>
-GitHub iamr0s — デバイスオーナー権限を複数アプリで共有
+<span class="lc-text"><strong>Dhizuku</strong><span class="lc-desc">GitHub iamr0s — デバイスオーナー権限を複数アプリで共有</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/dhizuku.jpg" alt="">
 </a>
 </div>
 
@@ -436,8 +436,8 @@ GitHub iamr0s — デバイスオーナー権限を複数アプリで共有
 
 <div class="linkcard">
 <a href="https://play.google.com/store/apps/details?id=org.swiftapps.swiftbackup">
-<strong>Swift Backup</strong><br>
-Google Play — Shizuku対応のバックアップアプリ
+<span class="lc-text"><strong>Swift Backup</strong><span class="lc-desc">Google Play — Shizuku対応のバックアップアプリ</span><span class="lc-host">play.google.com</span></span>
+<img class="lc-thumb" src="/images/cards/swift-backup.jpg" alt="">
 </a>
 </div>
 
@@ -445,8 +445,8 @@ Google Play — Shizuku対応のバックアップアプリ
 
 <div class="linkcard">
 <a href="https://play.google.com/store/apps/details?id=com.zacharee1.systemuituner">
-<strong>SystemUI Tuner</strong><br>
-Google Play — 隠しUI設定をいじれるアプリ
+<span class="lc-text"><strong>SystemUI Tuner</strong><span class="lc-desc">Google Play — 隠しUI設定をいじれるアプリ</span><span class="lc-host">play.google.com</span></span>
+<img class="lc-thumb" src="/images/cards/systemui-tuner.jpg" alt="">
 </a>
 </div>
 
@@ -454,8 +454,8 @@ Google Play — 隠しUI設定をいじれるアプリ
 
 <div class="linkcard">
 <a href="https://github.com/wxxsfxyzm/InstallerX-Revived">
-<strong>InstallerX Revived</strong><br>
-GitHub wxxsfxyzm — Shizukuでサイレントインストールできる高機能インストーラー
+<span class="lc-text"><strong>InstallerX Revived</strong><span class="lc-desc">GitHub wxxsfxyzm — Shizukuでサイレントインストールできる高機能インストーラー</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/installerx.jpg" alt="">
 </a>
 </div>
 
@@ -463,8 +463,8 @@ GitHub wxxsfxyzm — Shizukuでサイレントインストールできる高機�
 
 <div class="linkcard">
 <a href="https://github.com/ImranR98/Obtainium">
-<strong>Obtainium</strong><br>
-GitHub ImranR98 — GitHub等から直接アップデートを取得。Shizukuで自動インストールも
+<span class="lc-text"><strong>Obtainium</strong><span class="lc-desc">GitHub ImranR98 — GitHub等から直接アップデートを取得。Shizukuで自動インストールも</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/obtainium.jpg" alt="">
 </a>
 </div>
 
@@ -472,8 +472,8 @@ GitHub ImranR98 — GitHub等から直接アップデートを取得。Shizuku�
 
 <div class="linkcard">
 <a href="https://github.com/MorpheApp/morphe-manager">
-<strong>Morphe</strong><br>
-GitHub MorpheApp — パッチ後の自動インストールにShizuku対応
+<span class="lc-text"><strong>Morphe</strong><span class="lc-desc">GitHub MorpheApp — パッチ後の自動インストールにShizuku対応</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/morphe.jpg" alt="">
 </a>
 </div>
 
@@ -481,8 +481,8 @@ GitHub MorpheApp — パッチ後の自動インストールにShizuku対応
 
 <div class="linkcard">
 <a href="https://play.google.com/store/apps/details?id=ru.zdevs.zarchiver">
-<strong>ZArchiver</strong><br>
-Google Play — Shizuku経由でAndroid/data・obbにアクセスできるファイル管理アプリ
+<span class="lc-text"><strong>ZArchiver</strong><span class="lc-desc">Google Play — Shizuku経由でAndroid/data・obbにアクセスできるファイル管理アプリ</span><span class="lc-host">play.google.com</span></span>
+<img class="lc-thumb" src="/images/cards/zarchiver.jpg" alt="">
 </a>
 </div>
 
@@ -490,8 +490,8 @@ Google Play — Shizuku経由でAndroid/data・obbにアクセスできるファ
 
 <div class="linkcard">
 <a href="https://github.com/keymapperorg/KeyMapper">
-<strong>Key Mapper</strong><br>
-GitHub keymapperorg — Shizukuでエキスパートモード（画面オフでもリマップ）が使える
+<span class="lc-text"><strong>Key Mapper</strong><span class="lc-desc">GitHub keymapperorg — Shizukuでエキスパートモード（画面オフでもリマップ）が使える</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/keymapper.jpg" alt="">
 </a>
 </div>
 
@@ -499,8 +499,8 @@ GitHub keymapperorg — Shizukuでエキスパートモード（画面オフで�
 
 <div class="linkcard">
 <a href="https://github.com/timschneeb/awesome-shizuku">
-<strong>timschneeb/awesome-shizuku</strong><br>
-GitHub — Shizuku対応アプリのまとめリスト
+<span class="lc-text"><strong>timschneeb/awesome-shizuku</strong><span class="lc-desc">GitHub — Shizuku対応アプリのまとめリスト</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/awesome-shizuku.jpg" alt="">
 </a>
 </div>
 
@@ -508,8 +508,8 @@ GitHub — Shizuku対応アプリのまとめリスト
 
 <div class="linkcard">
 <a href="https://github.com/kabukabu-a11y/coloros-fcm">
-<strong>kabukabu-a11y/coloros-fcm</strong><br>
-GitHub — ColorOS-FCM（拙作のShizukuモジュール）
+<span class="lc-text"><strong>kabukabu-a11y/coloros-fcm</strong><span class="lc-desc">GitHub — ColorOS-FCM（拙作のShizukuモジュール）</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb" src="/images/cards/coloros-fcm.jpg" alt="">
 </a>
 </div>
 
