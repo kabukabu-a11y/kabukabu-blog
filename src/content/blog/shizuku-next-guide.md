@@ -4,7 +4,7 @@ description: "rootなしでアプリに強い権限を与えられる「Shizuku�
 date: 2026-11-29
 category: guide
 type: guide
-tags: ["Shizuku", "Shizuku-Next", "Android", "中国版スマホ", "OriginOS", "ColorOS"]
+tags: ["Shizuku", "Shizuku-Next", "Android", "中国版スマホ", "OriginOS", "ColorOS", "HyperOS", "MagicOS", "OneUI"]
 likes: 0
 draft: false
 ogImage: "/images/shizuku-next/hero-install.jpg"
