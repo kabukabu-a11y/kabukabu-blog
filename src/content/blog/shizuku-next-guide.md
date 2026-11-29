@@ -68,14 +68,14 @@ Shizuku-NextはGoogle Playにはありません。GitHubの公式リポジトリ
 <div class="linkcard">
 <a href="https://github.com/rushiranpise/Shizuku-Next">
 <span class="lc-text"><strong>rushiranpise/Shizuku-Next</strong><span class="lc-desc">GitHub — Shizuku-Next 公式リポジトリ</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/shizuku-next.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/shizuku-next.jpg" alt="">
 </a>
 </div>
 
 <div class="linkcard">
 <a href="https://github.com/rushiranpise/Shizuku-Next/releases">
 <span class="lc-text"><strong>Releases · rushiranpise/Shizuku-Next</strong><span class="lc-desc">GitHub — 最新版APKのダウンロードはこちら</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/shizuku-next-releases.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/shizuku-next-releases.jpg" alt="">
 </a>
 </div>
 
@@ -287,14 +287,14 @@ FCMを守るモジュールはOSごとに用意されていて、OriginOS向け�
 <div class="linkcard">
 <a href="https://github.com/miuiadmin/Berry-FCM">
 <span class="lc-text"><strong>Berry-FCM（OriginOS／vivo向け）</strong><span class="lc-desc">GitHub miuiadmin — OriginOSのFCMプッシュを守るShizukuモジュール</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/berry-fcm.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/berry-fcm.jpg" alt="">
 </a>
 </div>
 
 <div class="linkcard">
 <a href="https://github.com/kabukabu-a11y/coloros-fcm">
 <span class="lc-text"><strong>ColorOS-FCM（ColorOS向け）</strong><span class="lc-desc">GitHub kabukabu-a11y — ColorOS版のFCM守護モジュール（自作）</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/coloros-fcm.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/coloros-fcm.jpg" alt="">
 </a>
 </div>
 
@@ -410,7 +410,7 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 <div class="linkcard">
 <a href="https://github.com/aistra0528/Hail">
 <span class="lc-text"><strong>Hail</strong><span class="lc-desc">GitHub aistra0528 — Shizukuでアプリを凍結・無効化できるアプリ</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/hail.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/hail.jpg" alt="">
 </a>
 </div>
 
@@ -419,7 +419,7 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 <div class="linkcard">
 <a href="https://github.com/samolego/Canta">
 <span class="lc-text"><strong>Canta</strong><span class="lc-desc">GitHub samolego — Shizukuでプリインアプリをアンインストール</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/canta.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/canta.jpg" alt="">
 </a>
 </div>
 
@@ -428,7 +428,7 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 <div class="linkcard">
 <a href="https://github.com/iamr0s/Dhizuku">
 <span class="lc-text"><strong>Dhizuku</strong><span class="lc-desc">GitHub iamr0s — デバイスオーナー権限を複数アプリで共有</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/dhizuku.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/dhizuku.jpg" alt="">
 </a>
 </div>
 
@@ -455,7 +455,7 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 <div class="linkcard">
 <a href="https://github.com/wxxsfxyzm/InstallerX-Revived">
 <span class="lc-text"><strong>InstallerX Revived</strong><span class="lc-desc">GitHub wxxsfxyzm — Shizukuでサイレントインストールできる高機能インストーラー</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/installerx.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/installerx.jpg" alt="">
 </a>
 </div>
 
@@ -464,7 +464,7 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 <div class="linkcard">
 <a href="https://github.com/ImranR98/Obtainium">
 <span class="lc-text"><strong>Obtainium</strong><span class="lc-desc">GitHub ImranR98 — GitHub等から直接アップデートを取得。Shizukuで自動インストールも</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/obtainium.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/obtainium.jpg" alt="">
 </a>
 </div>
 
@@ -473,7 +473,7 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 <div class="linkcard">
 <a href="https://github.com/MorpheApp/morphe-manager">
 <span class="lc-text"><strong>Morphe</strong><span class="lc-desc">GitHub MorpheApp — パッチ後の自動インストールにShizuku対応</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/morphe.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/morphe.jpg" alt="">
 </a>
 </div>
 
@@ -491,7 +491,7 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 <div class="linkcard">
 <a href="https://github.com/keymapperorg/KeyMapper">
 <span class="lc-text"><strong>Key Mapper</strong><span class="lc-desc">GitHub keymapperorg — Shizukuでエキスパートモード（画面オフでもリマップ）が使える</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/keymapper.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/keymapper.jpg" alt="">
 </a>
 </div>
 
@@ -500,7 +500,7 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 <div class="linkcard">
 <a href="https://github.com/timschneeb/awesome-shizuku">
 <span class="lc-text"><strong>timschneeb/awesome-shizuku</strong><span class="lc-desc">GitHub — Shizuku対応アプリのまとめリスト</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/awesome-shizuku.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/awesome-shizuku.jpg" alt="">
 </a>
 </div>
 
@@ -509,7 +509,7 @@ Shizukuを入れたら、対応アプリで真価を発揮します。なお、*
 <div class="linkcard">
 <a href="https://github.com/kabukabu-a11y/coloros-fcm">
 <span class="lc-text"><strong>kabukabu-a11y/coloros-fcm</strong><span class="lc-desc">GitHub — ColorOS-FCM（拙作のShizukuモジュール）</span><span class="lc-host">github.com</span></span>
-<img class="lc-thumb" src="/images/cards/coloros-fcm.jpg" alt="">
+<img class="lc-thumb gh" src="/images/cards/coloros-fcm.jpg" alt="">
 </a>
 </div>
 

@@ -148,3 +148,4 @@ article.post th, article.post td {
   text-align: left; vertical-align: top;
 }
 article.post th { background: var(--card); }
+.linkcard img.lc-thumb.gh { object-position: left center; }
