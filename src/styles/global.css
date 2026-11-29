@@ -134,4 +134,8 @@ html { scroll-behavior: smooth; }
 }
 .lc-text strong { font-size: 15px; color: var(--fg); line-height: 1.4; }
 .lc-host { font-size: 12px; margin-top: 2px; }
-.lc-thumb { width: 118px; object-fit: cover; flex-shrink: 0; align-self: stretch; }
+.linkcard img.lc-thumb {
+  width: 118px; height: auto; max-height: none;
+  margin: 0; border-radius: 0; display: block;
+  object-fit: cover; flex-shrink: 0; align-self: stretch;
+}
