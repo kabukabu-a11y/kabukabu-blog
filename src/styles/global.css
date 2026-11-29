@@ -149,3 +149,9 @@ article.post th, article.post td {
 }
 article.post th { background: var(--card); }
 .linkcard img.lc-thumb.gh { object-position: right center; }
+.post-list li { display: flex; gap: 12px; align-items: center; }
+.post-item-main { flex: 1; min-width: 0; }
+.post-list img.post-thumb {
+  width: 112px; height: 80px; object-fit: cover;
+  border-radius: 8px; flex-shrink: 0;
+}

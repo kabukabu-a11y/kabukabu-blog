@@ -18,13 +18,15 @@ const guides = posts
   <ul class="post-list">
     {guides.map((p) => (
       <li>
-        <a class="title" href={`/blog/${p.id}`}>{p.data.title}</a>
+        <div class="post-item-main"><a class="title" href={`/blog/${p.id}`}>{p.data.title}</a>
         <div class="meta">
           <span class="badge cat">{CATEGORY_LABEL[p.data.category]}</span>
           <span class="badge">{TYPE_LABEL[p.data.type]}</span>
           <span>{fmtDate(p.data.date)}</span>
           {p.data.tags.map((t) => <span>#{t}</span>)}
         </div>
+      </div>
+        {p.data.ogImage && <img class="post-thumb" src={p.data.ogImage} alt="" />}
       </li>
     ))}
   </ul>
@@ -33,13 +35,15 @@ const guides = posts
   <ul class="post-list">
     {posts.map((p) => (
       <li>
-        <a class="title" href={`/blog/${p.id}`}>{p.data.title}</a>
+        <div class="post-item-main"><a class="title" href={`/blog/${p.id}`}>{p.data.title}</a>
         <div class="meta">
           <span class="badge cat">{CATEGORY_LABEL[p.data.category]}</span>
           <span class="badge">{TYPE_LABEL[p.data.type]}</span>
           <span>{fmtDate(p.data.date)}</span>
           {p.data.tags.map((t) => <span>#{t}</span>)}
         </div>
+      </div>
+        {p.data.ogImage && <img class="post-thumb" src={p.data.ogImage} alt="" />}
       </li>
     ))}
   </ul>
