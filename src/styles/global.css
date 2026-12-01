@@ -140,12 +140,13 @@ html { scroll-behavior: smooth; }
   object-fit: cover; flex-shrink: 0; align-self: stretch;
 }
 article.post table {
-  border-collapse: collapse; width: 100%; margin: 16px 0;
+  border-collapse: collapse; width: max-content; max-width: 100%; margin: 16px 0;
   font-size: 14px; display: block; overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
 }
 article.post th, article.post td {
   border: 1px solid var(--border); padding: 8px 10px;
-  text-align: left; vertical-align: top;
+  text-align: left; vertical-align: top; white-space: nowrap;
 }
 article.post th { background: var(--card); }
 .linkcard img.lc-thumb.gh { object-position: right center; }
