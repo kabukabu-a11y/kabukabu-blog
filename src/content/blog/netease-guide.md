@@ -49,18 +49,13 @@ QQ Musicはプランが細かく分かれていて、安い「音楽包（8元/�
 
 <table class="cmp">
 <thead>
-<tr><th>項目</th><th>NetEase 黒膠VIP</th><th>NetEase 黒膠SVIP</th><th>QQ Music 超級会員</th><th>Apple Music</th><th>Spotify</th><th>Amazon Music Unlimited</th><th>YouTube Music Premium</th></tr>
+<tr><th>項目</th><th>NetEase VIP</th><th>NetEase SVIP</th><th>QQ Music 超級会員</th><th>Apple Music</th><th>Spotify</th><th>Amazon Music Unlimited</th><th>YouTube Music Premium</th></tr>
 </thead>
 <tbody>
 <tr><th>月額</th><td><span class="best">連続15元（約360円）</span>／単発18元（約430円）</td><td>連続28元（約670円）／単発40元（約960円）</td><td>連続28元（約670円）／単発40元（約960円）</td><td>1,180円</td><td>1,080円</td><td>1,080円（プライム会員）／1,180円</td><td>1,080円</td></tr>
 <tr><th>年額</th><td><span class="best">セール時 約1,400円〜</span>／通常は連続158元（約3,780円）・単発216元（約5,170円）</td><td>セール時 約2,400円〜／通常は連続348元（約8,340円）・単発480元（約11,500円）</td><td>連続348元（約8,340円）</td><td>11,800円</td><td>年額プランなし</td><td>10,800円（プライム会員）</td><td>―</td></tr>
-<tr><th>曲数・ライブラリ</th><td><span class="best">公式表記1.5億</span>（有声コンテンツ込み）。中国の曲が特に豊富</td><td><span class="best">公式表記1.5億</span>（有声コンテンツ込み）。中国の曲が特に豊富</td><td>1億曲超。中国の曲が豊富</td><td>1億曲以上</td><td>1億曲以上</td><td>1億曲以上</td><td>1億曲以上＋YouTubeのライブ・カバー音源も聴けるので実質とても多い</td></tr>
+<tr><th>曲数・ライブラリ</th><td colspan="2">公式表記1.5億（有声コンテンツ込み）。中国の曲は意外と多くない</td><td>1億曲超。中国の曲が多い</td><td>1億曲以上</td><td>1億曲以上</td><td>1億曲以上</td><td><span class="best">1億曲以上＋YouTubeのライブ・カバー音源も聴けるので実質とても多い</span></td></tr>
 <tr><th>音質</th><td>ロスレス（SQ）＋ハイレゾ（高清臻音）</td><td><span class="best">ハイレゾ（超清母帯・最大24bit/192kHz）、空間オーディオ、Dolby Atmos対応</span></td><td><span class="best">ハイレゾ（最大24bit/192kHz）、臻品母带、Dolby Atmos対応</span></td><td>ロスレス＋ハイレゾ（最大24bit/192kHz）、空間オーディオ</td><td>ロスレス（FLAC・最大24bit/44.1kHz）</td><td>ロスレス＋ハイレゾ（Ultra HD・最大24bit/192kHz）、空間オーディオ</td><td>最大256kbps（ロスレスなし）</td></tr>
-<tr><th>日本の曲</th><td>Apple Music並みに多い。会員ならグレーアウトはほぼなし</td><td>Apple Music並みに多い。会員ならグレーアウトはほぼなし</td><td>最上位プランは海外での聴取に対応していて日本でも普通に使える（最安プランは半分程度聴けない）</td><td>多い</td><td>多い</td><td>多い</td><td><span class="best">とても多い</span>（YouTubeの音源も含む）</td></tr>
-<tr><th>中国の曲</th><td><span class="best">とても多い</span></td><td><span class="best">とても多い</span></td><td><span class="best">とても多い</span></td><td>少ない</td><td>少ない</td><td>少ない</td><td>少ない</td></tr>
-<tr><th>自分の曲を追加</th><td>音乐云盘にアップロード可（無料分はレベル制で最大100GB）</td><td><span class="best">音乐云盘 6TB</span></td><td>なし</td><td>iCloudミュージックライブラリで可</td><td>なし（端末内ファイルの再生のみ）</td><td>なし</td><td>なし</td></tr>
-<tr><th>日本語UI・サポート</th><td>公式アプリは中国語。日本語クライアント（MeiloX等）あり</td><td>公式アプリは中国語。日本語クライアント（MeiloX等）あり</td><td>中国語のみ</td><td><span class="best">日本語</span></td><td><span class="best">日本語</span></td><td><span class="best">日本語</span></td><td><span class="best">日本語</span></td></tr>
-<tr><th>導入の難易度</th><td>高い（登録・支払いに手順が要る。この記事で解説）</td><td>高い（登録・支払いに手順が要る。この記事で解説）</td><td>高い</td><td><span class="best">簡単</span></td><td><span class="best">簡単</span></td><td><span class="best">簡単</span></td><td><span class="best">簡単</span></td></tr>
 </tbody>
 </table>
 
