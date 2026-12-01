@@ -47,15 +47,22 @@ QQ Musicはプランが細かく分かれていて、安い「音楽包（8元/�
 
 日本の一般的な音楽サブスクとも比べておきます（料金は2026年12月時点・税込）。
 
-| サービス | 月額 | 年額 | ロスレス／ハイレゾ |
-|---|---|---|---|
-| **NetEase 黒膠VIP** | 連続契約15元（約360円） | セール時 約1,400円〜（筆者実績） | ○／○ |
-| **NetEase 黒膠SVIP** | 連続契約28元（約670円） | セール時 約2,400円〜（筆者実績） | ○／○（超清母帯） |
-| QQ Music | 8元〜（約190円〜） | ― | プランによる（最安プランは日本から半分程度聴けない） |
-| Apple Music | 1,180円 | 11,800円 | ○／○ |
-| Spotify | 1,080円 | 年額プランなし | ○／△（FLAC・最大44.1kHz） |
-| Amazon Music Unlimited | 1,080円（プライム会員）／1,180円（非会員） | 10,800円（プライム会員） | ○／○（Ultra HD） |
-| YouTube Music Premium | 1,080円 | ― | ×／×（最大256kbps） |
+<table class="cmp">
+<thead>
+<tr><th>項目</th><th>NetEase 黒膠VIP</th><th>NetEase 黒膠SVIP</th><th>QQ Music</th><th>Apple Music</th><th>Spotify</th><th>Amazon Music Unlimited</th><th>YouTube Music Premium</th></tr>
+</thead>
+<tbody>
+<tr><th>月額</th><td>約360円（連続契約15元）</td><td>約670円（連続契約28元）</td><td>約190円〜（8元〜）</td><td>1,180円</td><td>1,080円</td><td>1,080円（プライム会員）／1,180円</td><td>1,080円</td></tr>
+<tr><th>年額</th><td>セール時 約1,400円〜</td><td>セール時 約2,400円〜</td><td>―</td><td>11,800円</td><td>年額プランなし</td><td>10,800円（プライム会員）</td><td>―</td></tr>
+<tr><th>日本の曲</th><td>◎</td><td>◎</td><td>△（最安プランは半分程度聴けない）</td><td>◎</td><td>◎</td><td>◎</td><td>◎</td></tr>
+<tr><th>中国の曲</th><td>◎</td><td>◎</td><td>◎</td><td>△</td><td>△</td><td>△</td><td>△</td></tr>
+<tr><th>ロスレス</th><td>○</td><td>○</td><td>△（プランによる）</td><td>○</td><td>○</td><td>○</td><td>×</td></tr>
+<tr><th>ハイレゾ</th><td>○（高清臻音）</td><td>◎（超清母帯）</td><td>△（プランによる）</td><td>○</td><td>△（FLAC・最大44.1kHz）</td><td>○（Ultra HD）</td><td>×</td></tr>
+<tr><th>自分の曲を追加</th><td>○（音乐云盘）</td><td>◎（云盘6TB）</td><td>×</td><td>△（iCloudミュージックライブラリ）</td><td>×</td><td>×</td><td>×</td></tr>
+<tr><th>日本語UI・サポート</th><td>△（日本語クライアントあり）</td><td>△（日本語クライアントあり）</td><td>×</td><td>◎</td><td>◎</td><td>◎</td><td>◎</td></tr>
+<tr><th>導入の難易度</th><td>△（登録・支払いに手順が要る）</td><td>△（登録・支払いに手順が要る）</td><td>△</td><td>◎（簡単）</td><td>◎（簡単）</td><td>◎（簡単）</td><td>◎（簡単）</td></tr>
+</tbody>
+</table>
 
 日本のサブスクは**月1,080〜1,180円、年で1.3万円前後**が標準です。NetEaseはセールで年パスを買えば、その**数分の一**で済みます。NetEase自体、使い始めてしまえば**安定して普通に使えます**。日本のサブスクとの差は安定性ではなくて、**導入の難易度**です。登録・支払い・中国語UIといった最初のハードルが高い分、この記事で手順を全部説明しています。そのハードルを越えられるなら、コスパは圧倒的にNetEaseです。
 
