@@ -169,16 +169,21 @@ AltStoreやSideloadlyなどでIPAを自分で署名して入れる環境があ�
 日本の電話番号（+81）で登録できます。Androidでの手順が一番素直なのでおすすめです。
 
 1. アプリを起動し、ログイン画面を開く（または「我的（マイページ）」からログイン画面へ）
+
+<img class="shot" src="/images/netease/login-screen.jpg" alt="ログイン画面">
+
 2. 国番号を変更する：初期設定は中国の「+86」なので、タップしてリストから日本「+81」を選ぶ（日本はリストの**Rのあたり**にあります）
+
+<img class="shot" src="/images/netease/country-code.jpg" alt="国番号（+81）の選択画面">
+
 3. 電話番号を入力する：例）090-1234-5678なら、先頭の「0」を抜いた **9012345678** と入力するのが一般的です（そのまま入力して通る場合もあります）
 4. 「获取验证码（コードを取得）」をタップすると、SMSで6桁程度の認証コードが届くので、それを入力
+
+<img class="shot" src="/images/netease/verification-code.jpg" alt="認証コードの取得・入力画面">
+
 5. 名前を入力したら登録完了
 
 一度で通らなかった場合は、少し時間を置いてから赤いボタンを押し直してみてください。うまくいかない場合の原因と対処は、後述の「登録エラーの原因と対処」にまとめました。
-
-<img class="shot" src="/images/netease/login-screen.jpg" alt="ログイン画面">
-<img class="shot" src="/images/netease/country-code.jpg" alt="国番号（+81）の選択画面">
-<img class="shot" src="/images/netease/verification-code.jpg" alt="認証コードの取得・入力画面">
 
 ## 招待で最大7日分のVIPをもらう（新しいやり方）
 
@@ -194,8 +199,6 @@ AltStoreやSideloadlyなどでIPAを自分で署名して入れる環境があ�
 
 上の文案をコピーして网易云音乐アプリを開くか、リンクを直接開くと受け取れます（12月分の会員カードです。月が変わるとリンクも変わります）。
 
-
-
 SNSでも配布リンクが出回っているので、「黑胶邀请官」で検索して拾うのも手です。受け取ると贈った人を自動フォローする仕様があるようなので、気になる人は受け取り後にフォローを外してください。
 
 ## 主な使い方とおすすめ設定
@@ -209,7 +212,6 @@ SNSでも配布リンクが出回っているので、「黑胶邀请官」で�
 設定画面は、左上の3本線（ハンバーガー）を押して開いた画面の下の方にある「設定」から入れます。
 
 <img class="shot" src="/images/netease/side-menu.jpg" alt="3本線メニューを開いた画面">
-<img class="shot" src="/images/netease/settings.jpg" alt="設定画面">
 
 #### (a) 音に関する設定
 
@@ -218,6 +220,8 @@ SNSでも配布リンクが出回っているので、「黑胶邀请官」で�
 #### (b) 特典の利用
 
 VIP会員になると様々な音響効果やキャラクター設定などが使えるようになります。新しく追加されたものも含め、一通り試してみるのがおすすめです。
+
+<img class="shot" src="/images/netease/settings.jpg" alt="設定画面">
 
 ### 2. 音質のカスタマイズ
 
@@ -313,7 +317,6 @@ Androidで液体ガラス風の見た目を楽しみたいならMeiloX、iPhone�
 - WeChat Payの使い方｜日本人向け登録方法・クレジットカード・手数料（Trip.com）：https://jp.trip.com/blog/how-to-use-wechat-pay/?locale=ja-JP
 - Link a Foreign Card to WeChat Pay（PandaTrip、英語）：https://pandaontrip.com/wiki/payment/wechat-pay-foreign-card/
 
-
 ### バンドルカードでも払えました（筆者実測）
 
 クレジットカードを持っていない人向けに、筆者が実際に試した方法も書いておきます。
@@ -382,9 +385,10 @@ Androidで液体ガラス風の見た目を楽しみたいならMeiloX、iPhone�
 
 音響効果は、無料プランでも使えるものと、VIP／SVIP専用のものがあります。おすすめに丸を付けたものは、リスニング体験が一段階上がるのでぜひ試してください。微妙なチューニングの曲がとてもいい曲に化けることがあります。
 
+<img class="shot" src="/images/netease/sound-effects.jpg" alt="音響効果の一覧">
+
 SVIPだとさらに精度が良くなり、好みに合わせて音を変えられます（超おすすめ）。個人的には「これだけでSVIPの差額分くらいの価値はある」と思っています。SVIPは8D音質やDolby Atmosにも対応しています（こちらは未試用。友人の感想では結構いいらしいです）。
 
-<img class="shot" src="/images/netease/sound-effects.jpg" alt="音響効果の一覧">
 <img class="shot" src="/images/netease/svip-tuning.jpg" alt="SVIPの音響チューニング画面">
 
 ## テーマ（装扮）
@@ -392,7 +396,6 @@ SVIPだとさらに精度が良くなり、好みに合わせて音を変えら�
 左上の3本線から入れる「装扮」まわりで、プレイヤーの背景・アバター枠・アプリアイコン・起動画面などをまとめて着せ替えできます。結構いろいろなところが変わるので、試してみてください。
 
 ![テーマ（装扮）の入口](/images/netease/theme-entry.jpg)
-<img class="shot" src="/images/netease/theme-screen.jpg" alt="テーマ変更画面">
 
 ### 日本のIPテーマもあります
 
@@ -403,6 +406,8 @@ SVIPだとさらに精度が良くなり、好みに合わせて音を変えら�
 - **ちいかわ**：装扮セット（アバター・プレイヤー背景など）のコラボも実施されています
 
 他にもコラボ装扮は入れ替わりで出てくるので、「装扮」ページはちょくちょく覗く価値があります。
+
+<img class="shot" src="/images/netease/theme-screen.jpg" alt="テーマ変更画面">
 
 ### テーマまわりの課金の注意
 
@@ -423,9 +428,10 @@ SVIPだとさらに精度が良くなり、好みに合わせて音を変えら�
 2. 常時オンディスプレイ（AOD）にも歌詞を表示できる
 3. 中華公式のアプリストアからインストールが可能
 
+<img class="shot" src="/images/netease/island-lyrics.jpg" alt="island表示で歌詞が出ている例">
+
 最近はロック画面にも歌詞を表示できる機種もあるみたいです。中国版スマホを使っている人は、公式アプリ＋MeiloXの歌詞共有（Lyricon等）も含め、歌詞表示まわりがかなり快適です。
 
-<img class="shot" src="/images/netease/island-lyrics.jpg" alt="island表示で歌詞が出ている例">
 <img class="shot" src="/images/netease/aod-lyrics.jpg" alt="AODに歌詞が表示されている例">
 
 ## 欠点
