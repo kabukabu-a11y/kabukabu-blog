@@ -134,7 +134,12 @@ QQ Musicはプランが細かく分かれていて、安い「音楽包（8元/�
 
 公式サイトからダウンロードする方法が、最も安全で確実です。
 
-公式ダウンロードページ：https://music.163.com/download
+<div class="linkcard">
+<a href="https://music.163.com/download">
+<span class="lc-text"><strong>网易云音乐 公式ダウンロードページ</strong><span class="lc-desc">NetEase Cloud Music — PC／Android／iOS各版クライアントの公式ダウンロード</span><span class="lc-host">music.163.com</span></span>
+<img class="lc-thumb" src="/images/cards/netease-download.jpg" alt="">
+</a>
+</div>
 
 ### Android
 
@@ -251,7 +256,13 @@ VIP会員になると様々な音響効果やキャラクター設定などが�
 
 ![MeiloXのホーム画面（下部に再生中ミニプレーヤー、日本語のナビ表示）](/images/netease/meilox-home.jpg)
 
-- 配布元：https://github.com/MeiloX/MeiloX
+<div class="linkcard">
+<a href="https://github.com/MeiloX/MeiloX">
+<span class="lc-text"><strong>MeiloX/MeiloX</strong><span class="lc-desc">GitHub — Apple Music風の多音源Androidクライアント（日本語UI対応）</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb gh" src="/images/cards/meilox.jpg" alt="">
+</a>
+</div>
+
 - Apple Music風の見た目をした、Jetpack Compose製のAndroid向け多音源クライアント。网易云音乐の音源が標準で入っています
 - **UIが日本語に対応しています**（READMEにも日本語版があり、設定画面まで日本語で使えます。私はこれで网易云音乐のアカウントにログインして日常的に使っています）
 - 网易云音乐アカウントでログインでき、検索・歌単・歌詞・毎日のおすすめ・FMまで一通り使えます。液体ガラス（Liquid Glass）風の再生画面が売りです
@@ -267,7 +278,20 @@ VIP会員になると様々な音響効果やキャラクター設定などが�
 
 もう1つ紹介しておきたいのが「MeloX」です。名前がMeiloXと1文字違いでややこしいのですが、**MeiloXとは別プロジェクト**で、**既に存在するクライアント**です。
 
-- 配布元：https://github.com/youshen2/MeloX （Android版は移植版 https://github.com/lladlam/melox-android）
+<div class="linkcard">
+<a href="https://github.com/youshen2/MeloX">
+<span class="lc-text"><strong>youshen2/MeloX</strong><span class="lc-desc">GitHub — iOS／Android対応の网易云クライアント（日本語UI対応）</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb gh" src="/images/cards/melox.jpg" alt="">
+</a>
+</div>
+
+<div class="linkcard">
+<a href="https://github.com/lladlam/melox-android">
+<span class="lc-text"><strong>lladlam/melox-android</strong><span class="lc-desc">GitHub — MeloXのAndroid移植版はこちら</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb gh" src="/images/cards/melox-android.jpg" alt="">
+</a>
+</div>
+
 - **Android版もiOS版（IPA配布あり）もある**、マルチプラットフォームなクライアントです。网易云音乐の再生・歌詞・ライブラリまわりが一通り揃っています
 - **日本語UIに対応しています**
 - iOS版はIPAが配布されているので、サイドロード環境がある人はiPhoneでも使えます（詳しくは後述のIPAの項）
@@ -277,20 +301,58 @@ Androidで液体ガラス風の見た目を楽しみたいならMeiloX、iPhone�
 ### Windowsで使う場合
 
 - **公式PC版**：一番確実。UIは中国語のみですが、再生まわりは直感的に分かります
-- **YesPlayMusic**（https://github.com/qier222/YesPlayMusic）：見た目のきれいなデスクトップ向けサードパーティクライアント。Windows／Mac／Linux対応で、英語UIが用意されています。3.0では音源がプラグイン方式になったので、導入時に网易云音乐用プラグインの追加が必要です
-- **AlgerMusicPlayer**（https://github.com/algerkong/AlgerMusicPlayer）：デスクトップ歌詞やリモコン機能のあるElectron製クライアント。UIは中国語・英語中心です
-- **Melodia**（https://github.com/rinchao0721/melodia）：Kotlin Multiplatform製で、AndroidとWindowsの両対応。Spotify風UIの新しめのクライアントです
+- **YesPlayMusic**：見た目のきれいなデスクトップ向けサードパーティクライアント。Windows／Mac／Linux対応で、英語UIが用意されています。3.0では音源がプラグイン方式になったので、導入時に网易云音乐用プラグインの追加が必要です
+
+<div class="linkcard">
+<a href="https://github.com/qier222/YesPlayMusic">
+<span class="lc-text"><strong>qier222/YesPlayMusic</strong><span class="lc-desc">GitHub — 見た目のきれいなデスクトップ向けクライアント</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb gh" src="/images/cards/yesplaymusic.jpg" alt="">
+</a>
+</div>
+
+- **AlgerMusicPlayer**：デスクトップ歌詞やリモコン機能のあるElectron製クライアント。UIは中国語・英語中心です
+
+<div class="linkcard">
+<a href="https://github.com/algerkong/AlgerMusicPlayer">
+<span class="lc-text"><strong>algerkong/AlgerMusicPlayer</strong><span class="lc-desc">GitHub — デスクトップ歌詞やリモコン機能のあるElectron製クライアント</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb gh" src="/images/cards/algermusicplayer.jpg" alt="">
+</a>
+</div>
+
+- **Melodia**：Kotlin Multiplatform製で、AndroidとWindowsの両対応。Spotify風UIの新しめのクライアントです
+
+<div class="linkcard">
+<a href="https://github.com/rinchao0721/melodia">
+<span class="lc-text"><strong>rinchao0721/Melodia</strong><span class="lc-desc">GitHub — Spotify風UIのKotlin Multiplatform製クライアント</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb gh" src="/images/cards/melodia.jpg" alt="">
+</a>
+</div>
 
 ### iOSでIPAを使う場合（MeiloXとMeloXの書き分け）
 
 ここは名前が似ていて混同しやすいので、はっきり書いておきます。
 
 - **MeiloX本家の公式IPAは現時点ではありません**。本家の配布物はAndroidのAPKだけで、iOS／IPA方面は今後登場予定という位置づけです
-- ただし、有志によるFlutter復刻版「meilox-flutter」が、無署名IPA（meilox-unsigned.ipa）をGitHubで配布しています：https://github.com/zhuof725/meilox-flutter/releases
+- ただし、有志によるFlutter復刻版「meilox-flutter」が、無署名IPA（meilox-unsigned.ipa）をGitHubで配布しています
+
+<div class="linkcard">
+<a href="https://github.com/zhuof725/meilox-flutter/releases">
+<span class="lc-text"><strong>Releases · zhuof725/meilox-flutter</strong><span class="lc-desc">GitHub — MeiloXのFlutter復刻版。無署名IPAの配布はこちら</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb gh" src="/images/cards/meilox-flutter.jpg" alt="">
+</a>
+</div>
+
 - これは**本家MeiloXとは無関係の別プロジェクト**です。「MeiloXのIPAが出た」という話は、この復刻版を指していることが多いので混同しないでください
 - AltStore／Sideloadlyで自分のApple IDで再署名して入れる方式です（無料Apple IDだと7日ごとの再署名が必要）
 - あくまでUI復刻の実験的プロジェクトで、音源キーを設定しないと無料曲しか再生できません
-- iOSで今すぐ使えるIPA配布のクライアントとしては、名前の似た**別プロジェクト「MeloX」**が既に存在します。日本語対応で、公式に無署名IPAを配布しています：https://github.com/youshen2/MeloX/releases
+- iOSで今すぐ使えるIPA配布のクライアントとしては、名前の似た**別プロジェクト「MeloX」**が既に存在します。日本語対応で、公式に無署名IPAを配布しています
+
+<div class="linkcard">
+<a href="https://github.com/youshen2/MeloX/releases">
+<span class="lc-text"><strong>Releases · youshen2/MeloX</strong><span class="lc-desc">GitHub — MeloXのIPA／APKのダウンロードはこちら</span><span class="lc-host">github.com</span></span>
+<img class="lc-thumb gh" src="/images/cards/melox-releases.jpg" alt="">
+</a>
+</div>
 
 出所不明のIPA配布サイトも検索に引っかかりますが、リンクは必ずGitHubの公式リポジトリから取ってください。
 
@@ -317,8 +379,19 @@ Androidで液体ガラス風の見た目を楽しみたいならMeiloX、iPhone�
 
 詳しい登録手順は、こちらの解説が分かりやすいです。
 
-- WeChat Payの使い方｜日本人向け登録方法・クレジットカード・手数料（Trip.com）：https://jp.trip.com/blog/how-to-use-wechat-pay/?locale=ja-JP
-- Link a Foreign Card to WeChat Pay（PandaTrip、英語）：https://pandaontrip.com/wiki/payment/wechat-pay-foreign-card/
+<div class="linkcard">
+<a href="https://jp.trip.com/blog/how-to-use-wechat-pay/?locale=ja-JP">
+<span class="lc-text"><strong>WeChat Payの使い方｜日本人向け登録方法・クレジットカード・手数料</strong><span class="lc-desc">Trip.com — 日本のクレジットカードでWeChat Payに登録する手順を日本語で解説</span><span class="lc-host">jp.trip.com</span></span>
+<img class="lc-thumb" src="/images/cards/trip-wechatpay.jpg" alt="">
+</a>
+</div>
+
+<div class="linkcard">
+<a href="https://pandaontrip.com/wiki/payment/wechat-pay-foreign-card/">
+<span class="lc-text"><strong>Link a Foreign Card to WeChat Pay</strong><span class="lc-desc">PandaTrip — 外国発行カードをWeChat Payに登録する方法（英語）</span><span class="lc-host">pandaontrip.com</span></span>
+<img class="lc-thumb" src="/images/cards/pandatrip-wechatpay.jpg" alt="">
+</a>
+</div>
 
 ### バンドルカードでも払えました（筆者実測）
 
