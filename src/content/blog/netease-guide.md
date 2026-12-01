@@ -55,7 +55,7 @@ QQ Musicはプランが細かく分かれていて、安い「音楽包（8元/�
 <tr><th>月額</th><td><span class="best">連続15元（約360円）</span>／単発18元（約430円）</td><td>連続28元（約670円）／単発40元（約960円）</td><td>連続28元（約670円）／単発40元（約960円）</td><td>1,180円</td><td>1,080円</td><td>1,080円（プライム会員）／1,180円</td><td>1,080円</td></tr>
 <tr><th>年額</th><td><span class="best">セール時 約1,400円〜</span>／通常は連続158元（約3,780円）・単発216元（約5,170円）</td><td>セール時 約2,400円〜／通常は連続348元（約8,340円）・単発480元（約11,500円）</td><td>連続348元（約8,340円）</td><td>11,800円</td><td>年額プランなし</td><td>10,800円（プライム会員）</td><td>―</td></tr>
 <tr><th>曲数・ライブラリ</th><td colspan="2">公式表記1.5億（有声コンテンツ込み）。中国の曲は意外と多くない</td><td>1億曲超。中国の曲が多い</td><td>1億曲以上</td><td>1億曲以上</td><td>1億曲以上</td><td><span class="best">1億曲以上＋YouTubeのライブ・カバー音源も聴けるので実質とても多い</span></td></tr>
-<tr><th>音質</th><td>ロスレス（SQ）＋ハイレゾ（高清臻音）</td><td><span class="best">ハイレゾ（超清母帯・最大24bit/192kHz）、空間オーディオ、Dolby Atmos対応</span></td><td><span class="best">ハイレゾ（最大24bit/192kHz）、臻品母带、Dolby Atmos対応</span></td><td>ロスレス＋ハイレゾ（最大24bit/192kHz）、空間オーディオ</td><td>ロスレス（FLAC・最大24bit/44.1kHz）</td><td>ロスレス＋ハイレゾ（Ultra HD・最大24bit/192kHz）、空間オーディオ</td><td>最大256kbps（ロスレスなし）</td></tr>
+<tr><th>音質</th><td>ロスレス（SQ）＋ハイレゾ（高清臻音）。ほとんどの曲で対応</td><td><span class="best">ハイレゾ（超清母帯・最大24bit/192kHz）、空間オーディオ、Dolby Atmos対応。ほとんどの曲で対応</span></td><td><span class="best">ハイレゾ（最大24bit/192kHz）、臻品母带、Dolby Atmos対応。ほとんどの曲で対応</span></td><td>ロスレス＋ハイレゾ（最大24bit/192kHz、対応曲は一部で大半はロスレスまで）、Dolby Atmos空間オーディオ</td><td>ロスレス（FLAC・最大24bit/44.1kHz）まで</td><td>ロスレス＋ハイレゾ（Ultra HD・最大24bit/192kHz、対応曲は一部で大半はロスレスまで）、空間オーディオ</td><td>最大256kbps（ロスレスなし）</td></tr>
 </tbody>
 </table>
 
