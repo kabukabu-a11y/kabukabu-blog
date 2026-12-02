@@ -35,7 +35,12 @@ const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
     )}
     <Content />
     {post.data.noteUrl && (
-      <p><a href={post.data.noteUrl} target="_blank" rel="noopener">noteで読む（移行前の原文）</a></p>
+      <div class="linkcard">
+        <a href={post.data.noteUrl} target="_blank" rel="noopener">
+          <span class="lc-text"><strong>{post.data.title}｜note</strong><span class="lc-desc">noteで公開していた移行前の原文</span><span class="lc-host">note.com</span></span>
+          {post.data.ogImage && <img class="lc-thumb" src={post.data.ogImage} alt="" />}
+        </a>
+      </div>
     )}
     <div class="like-box">
       <button id="like-btn" class="like-btn" type="button" aria-pressed="false">
