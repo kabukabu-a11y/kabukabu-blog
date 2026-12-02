@@ -50,7 +50,7 @@ Black Shark FunCooler 6 Proは、最大35Wの強力な冷却出力を誇る最�
 
 その後、Amazonでも販売が始まったので、今は国内でも普通に買えます。
 
-[Amazonで「Black Shark FunCooler 6 Pro」を検索](https://www.amazon.co.jp/s?k=Black+Shark+FunCooler+6+Pro)
+[Amazonの製品ページはこちら](https://www.amazon.co.jp/dp/B0GTV71HP3)
 
 ## 開封
 
@@ -247,6 +247,10 @@ Black Shark FunCooler 6 Proは、最大35Wの強力な冷却出力を誇る最�
 前作も日本発売されていたので、日本で発売される可能性は非常に高いです。
 
 面白い製品なのでぜひ日本にもきてほしいです。
+
+**追記：その後、本当に日本でも発売されました。** 今はAmazonで普通に買えます。
+
+[Amazonの製品ページはこちら](https://www.amazon.co.jp/dp/B0GTV71HP3)
 
 ## まとめ
 
