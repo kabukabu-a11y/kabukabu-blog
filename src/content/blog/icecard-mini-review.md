@@ -30,6 +30,10 @@ unlisted: true
 
 日本での正規販売はありません。筆者はAliExpressで購入しました（YOHI Store、**3,260円**）。ショップやタイミングによっては**2,800円前後**で買えたという話もあり、中国価格（199元）と比べても極端なプレミアは付いていません。
 
+![AliExpressの注文画面](/images/icecard/aliexpress-order.jpg)
+
+実際の注文画面です。表示価格4,914円のところ、割引が効いて合計3,260円でした。
+
 [AliExpressで「OnePlus 磁吸冰冰卡 Mini」を検索](https://www.aliexpress.com/wholesale?SearchText=%E4%B8%80%E5%8A%A0+%E7%A3%81%E5%90%B8%E5%86%B0%E5%86%B0%E5%8D%A1+Mini)
 
 キャッチコピーは「超小超便携｜无需外接电源｜静音运行（超小型・超携帯／外付け電源いらず／静音動作）」。この3つがこの製品の全てと言ってもいいです。
