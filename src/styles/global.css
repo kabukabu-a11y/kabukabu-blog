@@ -44,13 +44,19 @@ h2.section {
   font-size: 18px; margin: 32px 0 12px;
   border-left: 4px solid var(--accent); padding-left: 10px;
 }
-.post-list { list-style: none; margin: 0; padding: 0; }
+.post-list {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; grid-template-columns: 1fr; gap: 10px;
+}
+@media (min-width: 700px) {
+  .post-list { grid-template-columns: 1fr 1fr; }
+}
 .post-list li {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: 10px;
-  padding: 12px 16px;
-  margin-bottom: 10px;
+  padding: 0;
+  overflow: hidden;
 }
 .post-list .title { font-weight: 700; color: var(--fg); font-size: 16px; }
 .meta { font-size: 12px; color: var(--muted); display: flex; gap: 8px; flex-wrap: wrap; }
@@ -150,11 +156,11 @@ article.post th, article.post td {
 }
 article.post th { background: var(--card); }
 .linkcard img.lc-thumb.gh { object-position: right center; }
-.post-list li { display: flex; gap: 12px; align-items: center; }
-.post-item-main { flex: 1; min-width: 0; }
+.post-list li { display: flex; flex-direction: column; }
+.post-item-main { padding: 12px 16px 14px; min-width: 0; }
 .post-list img.post-thumb {
-  width: 112px; height: 80px; object-fit: cover;
-  border-radius: 8px; flex-shrink: 0;
+  order: -1; width: 100%; height: auto; aspect-ratio: 16 / 9;
+  object-fit: cover; display: block;
 }
 article.post table.cmp td { white-space: normal; min-width: 150px; }
 article.post table.cmp th { white-space: normal; min-width: 110px; }
