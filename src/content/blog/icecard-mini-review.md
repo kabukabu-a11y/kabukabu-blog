@@ -1,5 +1,5 @@
 ---
-title: "OnePlus 磁吸冰卡 Mini レビュー｜カードサイズのスマホクーラー、薄さの代償は冷却力"
+title: "OnePlus Magnetic Ice Card Mini（磁吸冰冰卡 Mini）レビュー｜カードサイズのスマホクーラー、薄さの代償は冷却力"
 description: "OnePlus（一加）のマグネット式スマホクーラー「磁吸冰卡 Mini」を詳しくレビュー。銀行カードより小さい70×53.4mm・約50gの超小型クーラーの実測、初代との比較、Black Sharkのマグネットクーラーとの比較まで。"
 date: 2026-12-02
 category: "review"
