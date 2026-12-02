@@ -8,7 +8,7 @@ tags: ["Black Shark", "冷却"]
 likes: 4
 noteUrl: "https://note.com/clean_ixia3492/n/n988ca229b868"
 draft: false
-ogImage: "/images/funcooler/display.jpg"
+ogImage: "/images/note-covers/funcooler-6-pro.jpg"
 ---
 
 今回は多分日本で初めてBlack Shark FunCooler 6 Proを手に入れたんでレビューしていきます。
