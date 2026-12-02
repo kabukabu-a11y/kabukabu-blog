@@ -7,7 +7,7 @@ type: "review"
 tags: ["OnePlus", "一加", "スマホクーラー", "中華ガジェット", "Black Shark"]
 ogImage: "/images/icecard/desk-set.jpg"
 draft: false
-unlisted: true
+unlisted: false
 ---
 
 スマホクーラーって、だいたいデカくてゴツいじゃないですか。そこにOnePlus（一加）が出してきたのが、銀行カードより小さいマグネット式クーラー「磁吸冰卡 Mini」です。
